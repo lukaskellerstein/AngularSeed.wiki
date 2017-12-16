@@ -142,7 +142,7 @@ import { AppComponent } from './app.component';
  ],
  imports: [
    BrowserModule,
-   **BrowserAnimationsModule,**
+   BrowserAnimationsModule,
    MymaterialModule
  ],
  providers: [],
