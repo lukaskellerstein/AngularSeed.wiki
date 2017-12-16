@@ -10,7 +10,7 @@ yarn add bootstrap@4.0.0-alpha.6
 
 Add into Angular CLI
 
-```SCSS
+```
 "styles": [
          "../node_modules/bootstrap/dist/css/bootstrap.min.css",
         "styles.css",
