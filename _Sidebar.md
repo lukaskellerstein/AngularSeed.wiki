@@ -6,7 +6,7 @@
 
 [3. Add Bootstrap](https://github.com/lukaskellerstein/AngularSeed/wiki/Add-Bootstrap)
 
-[4. Add Font-awesome]()
+[4. Add Font-awesome](https://github.com/lukaskellerstein/AngularSeed/wiki/Add-Font-Awesome)
 
 [5. Create new components]()
 
