@@ -28,3 +28,8 @@ Add into styles.scss`
 
 `@import "~@angular/material/prebuilt-themes/indigo-pink.css";`
 
+## Create Custom Material Module
+
+`ng generate module mymaterial --flat --module=app`
+
+
