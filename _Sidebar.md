@@ -12,4 +12,4 @@
 
 [6. Add Routing](https://github.com/lukaskellerstein/AngularSeed/wiki/Add-routing)
 
-[7. Create Layout]()
+[7. Create Layout](https://github.com/lukaskellerstein/AngularSeed/wiki/Create-layout)
