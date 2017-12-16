@@ -1,10 +1,10 @@
 # New Project
 
-`ng new AngularSeed --style=scss`
-
-`cd AngularSeed`
-
-`yarn`
+```
+ng new AngularSeed --style=scss
+cd AngularSeed
+yarn
+```
 
 # Add Material Design
 
