@@ -4,7 +4,7 @@
 
 [2. Add Material design](https://github.com/lukaskellerstein/AngularSeed/wiki/Add-Material-design)
 
-[3. Add Bootstrap]()
+[3. Add Bootstrap](https://github.com/lukaskellerstein/AngularSeed/wiki/Add-Bootstrap)
 
 [4. Add Font-awesome]()
 
