@@ -1,6 +1,6 @@
 Steps, which I used for this AngularSeed project
 
-[1. Create project](https://github.com/lukaskellerstein/AngularSeed/wiki/Add-Material-design)
+[1. Create project](https://github.com/lukaskellerstein/AngularSeed/wiki/New-Project)
 
 [2. Add Material design](https://github.com/lukaskellerstein/AngularSeed/wiki/Add-Material-design)
 
