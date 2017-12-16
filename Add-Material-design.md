@@ -1,5 +1,3 @@
-# Add Material Design
-
 > https://material.angular.io/guide/getting-started
 
 Add Material design libraries
