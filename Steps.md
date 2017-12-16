@@ -21,11 +21,15 @@ yarn add hammerjs
 
 Add into main.ts
 
-`import 'hammerjs';`
+```TypeScript
+import 'hammerjs';
+```
 
 Add into styles.scss`
 
-`@import "~@angular/material/prebuilt-themes/indigo-pink.css";`
+```scss
+@import "~@angular/material/prebuilt-themes/indigo-pink.css";
+```
 
 ## Create Custom Material Module
 
@@ -35,7 +39,7 @@ Generate a new module
 
 This copy into mymaterial.module.ts
 
-```
+```TypeScript
 import {NgModule} from '@angular/core';
 import {
   MatAutocompleteModule,
