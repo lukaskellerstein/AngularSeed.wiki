@@ -1,0 +1,14 @@
+```Shell
+yarn add font-awesome
+```
+
+Add into Angular CLI
+
+```
+"styles": [
+       "../node_modules/bootstrap/dist/css/bootstrap.min.css",
+       "../node_modules/font-awesome/css/font-awesome.css",
+       "styles.scss"
+     ],
+```
+
