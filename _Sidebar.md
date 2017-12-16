@@ -8,7 +8,7 @@
 
 [4. Add Font-awesome](https://github.com/lukaskellerstein/AngularSeed/wiki/Add-Font-Awesome)
 
-[5. Create new components]()
+[5. Create new components](https://github.com/lukaskellerstein/AngularSeed/wiki/Create-new-components)
 
 [6. Add Routing]()
 
