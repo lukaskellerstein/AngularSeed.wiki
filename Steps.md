@@ -1,6 +1,6 @@
 # New Project
 
-```
+```Shell
 ng new AngularSeed --style=scss
 cd AngularSeed
 yarn
@@ -12,7 +12,7 @@ yarn
 
 Add Material design libraries
 
-```
+```Shell
 yarn add @angular/material
 yarn add @angular/cdk
 yarn add @angular/animations
@@ -35,7 +35,9 @@ Add into styles.scss`
 
 Generate a new module
 
-`ng generate module mymaterial --flat --module=app`
+```Shell
+ng generate module mymaterial --flat --module=app
+```
 
 This copy into mymaterial.module.ts
 
@@ -159,5 +161,22 @@ import { AppComponent } from './app.component';
 export class AppModule { }
 ```
 
+# Add Bootstrap
 
-# Add Material Design
+> https://github.com/valor-software/ngx-bootstrap/blob/development/docs/getting-started/ng-cli.md
+
+Add Bootstrap libraries
+
+```Shell
+yarn add ngx-bootstrap
+yarn add bootstrap@4.0.0-alpha.6
+```
+
+Add into Angular CLI
+
+```
+"styles": [
+         "../node_modules/bootstrap/dist/css/bootstrap.min.css",
+        "styles.css",
+      ],
+```
