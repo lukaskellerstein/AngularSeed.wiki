@@ -10,7 +10,8 @@
 
 > https://material.angular.io/guide/getting-started
 
-`//ADD MATERIAL DESIGN`
+Add Material design libraries
+
 `yarn add @angular/material`
 
 `yarn add @angular/cdk`
@@ -19,11 +20,11 @@
 
 `yarn add hammerjs`
 
-`//ADD to main.ts`
+Add into main.ts
 
 `import 'hammerjs';`
 
-`//ADD to styles.scss`
+Add into styles.scss`
 
 `@import "~@angular/material/prebuilt-themes/indigo-pink.css";`
 
