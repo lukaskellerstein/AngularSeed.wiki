@@ -12,12 +12,12 @@
 
 Add Material design libraries
 
-``
+```
 yarn add @angular/material
 yarn add @angular/cdk
 yarn add @angular/animations
 yarn add hammerjs
-``
+```
 
 Add into main.ts
 
