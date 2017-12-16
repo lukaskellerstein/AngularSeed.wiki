@@ -1,4 +1,4 @@
-Steps 
+# Steps 
 
 [1. Create project](https://github.com/lukaskellerstein/AngularSeed/wiki/Add-Material-design)
 
