@@ -129,4 +129,31 @@ import {PortalModule} from '@angular/cdk/portal';
 export class MymaterialModule {}
 ```
 
+Add reference to BrowserAnimationModule
 
+```
+import { BrowserModule } from '@angular/platform-browser';
+**import { BrowserAnimationsModule } from '@angular/platform-browser/animations';**
+import { NgModule } from '@angular/core';
+
+import { MymaterialModule } from './mymaterial.module';
+import { AppComponent } from './app.component';
+
+
+@NgModule({
+ declarations: [
+   AppComponent
+ ],
+ imports: [
+   BrowserModule,
+   **BrowserAnimationsModule,**
+   MymaterialModule
+ ],
+ providers: [],
+ bootstrap: [AppComponent]
+})
+export class AppModule { }
+```
+
+
+# Add Material Design
