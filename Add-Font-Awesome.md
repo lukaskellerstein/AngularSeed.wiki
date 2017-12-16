@@ -1,3 +1,5 @@
+Add font-awesome libraries
+
 ```Shell
 yarn add font-awesome
 ```
