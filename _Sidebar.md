@@ -10,6 +10,6 @@
 
 [5. Create new components](https://github.com/lukaskellerstein/AngularSeed/wiki/Create-new-components)
 
-[6. Add Routing]()
+[6. Add Routing](https://github.com/lukaskellerstein/AngularSeed/wiki/Add-routing)
 
 [7. Create Layout]()
